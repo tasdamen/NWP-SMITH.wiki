@@ -1,5 +1,4 @@
-Welcome to the NWP-SMITH wiki! **Please commit more frequently so it helps evaluate the progress.**
-
+![](https://github.com/tasdamen/NWP-SMITH/blob/master/nwp.png)
 # Git Commands
 * To pull latest code run the following command; `git pull origin master`
 * To push code run the following command; `git push origin master`
