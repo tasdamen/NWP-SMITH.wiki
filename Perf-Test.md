@@ -1,4 +1,7 @@
 Running 10 concurrent client with the following code:
+
+***
+
 `static void Main(string[] args)`
         `{`
             `Stopwatch sp = new Stopwatch();`
@@ -21,6 +24,8 @@ Running 10 concurrent client with the following code:
             `sp.Stop();`
             `Console.WriteLine("Completed in:" + sp.ElapsedMilliseconds);`
         `}`
+
+***
 
 Does the following:
 + Creates 10 threads to make the request for a specific product
